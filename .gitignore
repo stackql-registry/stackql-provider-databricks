@@ -29,3 +29,7 @@ billable_usage.csv
 pyrefly.toml
 .env.*
 !.env.*.example
+# Claude Code: per-user settings (settings.local.json) and local state stay untracked;
+# shared project commands under .claude/commands/ are tracked
+/.claude/*
+!/.claude/commands/
