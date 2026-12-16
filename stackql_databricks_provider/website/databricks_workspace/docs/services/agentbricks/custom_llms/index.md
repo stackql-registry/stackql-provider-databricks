@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage databricks_workspace resources using SQL
+description: "Query, deploy and manage the custom_llms resource in the databricks_workspace agentbricks service using SQL"
 custom_edit_url: null
 image: /img/stackql-databricks_workspace-provider-featured-image.png
 ---

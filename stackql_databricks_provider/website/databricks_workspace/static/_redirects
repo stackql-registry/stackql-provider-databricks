@@ -1,0 +1,11 @@
+# Legacy /providers/<slug> pages, removed from src/pages: send old bookmarks
+# straight to each provider's docs site. /providers and /providers/databricks
+# are redirected by the shared config.
+/providers/aws        https://aws-provider.stackql.io/  301
+/providers/azure      https://azure-provider.stackql.io/  301
+/providers/confluent  https://confluent-provider.stackql.io/  301
+/providers/github     https://github-provider.stackql.io/  301
+/providers/google     https://google-provider.stackql.io/  301
+/providers/okta       https://okta-provider.stackql.io/  301
+/providers/openai     https://openai-provider.stackql.io/  301
+/providers/snowflake  https://snowflake-provider.stackql.io/  301
