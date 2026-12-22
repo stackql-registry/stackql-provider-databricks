@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage databricks_account resources using SQL
+description: "Query, deploy and manage the direct_group_members resource in the databricks_account iamv2 service using SQL"
 custom_edit_url: null
 image: /img/stackql-databricks_account-provider-featured-image.png
 ---

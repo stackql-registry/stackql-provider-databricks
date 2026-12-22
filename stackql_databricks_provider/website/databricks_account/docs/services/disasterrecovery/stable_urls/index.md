@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage databricks_account resources using SQL
+description: "Query, deploy and manage the stable_urls resource in the databricks_account disasterrecovery service using SQL"
 custom_edit_url: null
 image: /img/stackql-databricks_account-provider-featured-image.png
 ---
